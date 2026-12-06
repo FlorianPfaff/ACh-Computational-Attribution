@@ -1,0 +1,17 @@
+candidate_a,candidate_b,correlation
+moved,moved,1.0
+moved,surprise,0.7691780647747651
+moved,update,0.690137101246029
+moved,environment_recency,-0.016923928624892875
+surprise,moved,0.7691780647747651
+surprise,surprise,1.0
+surprise,update,0.9893363409815491
+surprise,environment_recency,0.024159623226174768
+update,moved,0.6901371012460289
+update,surprise,0.9893363409815491
+update,update,1.0
+update,environment_recency,0.01603228158421038
+environment_recency,moved,-0.016923928624892875
+environment_recency,surprise,0.024159623226174768
+environment_recency,update,0.01603228158421038
+environment_recency,environment_recency,1.0

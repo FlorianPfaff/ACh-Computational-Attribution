@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "analysis": "leave_one_mouse_out_feasible_gls",
+  "analysis_git_commit": "59943107cbad8db457af8820073ae89376e060f5",
+  "generated_at_utc": "2026-08-25T00:01:46Z",
+  "source": {
+    "article_doi": "10.1523/JNEUROSCI.0133-25.2025",
+    "dataset_repository": "dannenberglab/Cholinergic-dynamics-in-spatial-exploration",
+    "dataset_commit": "f95103f1788d16bd0da75a025198fb8d2bf59814",
+    "public_drive_file_id": "15BK-5h9BNOI2zEvC-BbjtPiec7vh9Qat",
+    "archive_name": "all_data.zip",
+    "archive_size_bytes": 611497723,
+    "archive_sha256": "eb36477b863dcd0fe94812fd1ce44277c10602c8c92a95fb08a22ec580246f95",
+    "dataset_lock_sha256": "a895318acac8362a454815ab6434a5d4ae892d88a25d2b2644d7f3f9c061a7e"
+  },
+  "command": "PYTHONPATH=. python3 -m real_data.moghadam.validation.run --data <locked-data-root> --lock real_data/moghadam/dataset_lock.json --output <fresh-output-dir>",
+  "execution": {
+    "host_class": "gpuserver4090",
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "elapsed_seconds": 12.53,
+    "maximum_resident_set_kib": 194208,
+    "exit_status": 0
+  },
+  "cohort": {
+    "mice": 6,
+    "sessions": 20,
+    "one_second_samples": 17905,
+    "moved_object_sessions": 10
+  },
+  "retained_evidence": [
+    "summary.json",
+    "model_scores.csv",
+    "nested_model_scores.csv",
+    "candidate_correlations.csv",
+    "fold_scores.csv",
+    "exploration_mouse_effects.csv",
+    "RUN_LOG.txt"
+  ],
+  "excluded_regenerable_outputs": {
+    "session_summary.csv": "session-level detail is unnecessary for the claim-limited freeze",
+    "onset_timecourse.csv": "dense time-course detail is unnecessary for the claim-limited freeze",
+    "exploration_session_effects.csv": "session-level detail is unnecessary for the claim-limited freeze",
+    "figures": "fully regenerable from the locked analysis and retained aggregate tables"
+  },
+  "redistribution_boundary": "The public third-party archive and extracted session CSVs are not redistributed. The evidence directory contains only compact derived scores, mouse-level aggregates, a summary, and an execution log.",
+  "claim_boundary": "This retrospective held-out decomposition does not identify gain versus surprise at matched confidence. A moved-object directional positive control is reproduced, but the exact six-mouse two-sided test is 0.0625; recency, update, and surprise comparisons remain mouse-level inconclusive."
+}
