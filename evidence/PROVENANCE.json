@@ -1,0 +1,100 @@
+{
+  "created": "2026-10-01",
+  "scope": "Exact copies from completed local frozen capsules; full capsules are maintained separately and not publicly archived.",
+  "source_manifest_hashes": [
+    {
+      "capsule": "purity_power",
+      "source": "paper-identification/research/purity_power/MANIFEST.json",
+      "sha256": "d57a12ccef9f4d8375ddb2111da9aa1d93e681e9cbaafcf568155a652cad3f16"
+    },
+    {
+      "capsule": "purity_frontier",
+      "source": "paper-identification/research/purity_frontier/MANIFEST.json",
+      "sha256": "ff9e29387022a7ef1a63735b116825ea2edf489caa4b603a76f35d2d1bed7394"
+    },
+    {
+      "capsule": "identification_followup",
+      "source": "paper-identification/research/identification_followup/MANIFEST.json",
+      "sha256": "e662622b3957a51864af022c95f8d6f285acc75f825e049b19e07f80f60439ab"
+    },
+    {
+      "capsule": "learning_information",
+      "source": "paper-identification/research/learning_information/MANIFEST.json",
+      "sha256": "920c0a2ef3ea5d170eef2d9f0a4420a6f71d7d25fb5d9176b5e9775418923182"
+    }
+  ],
+  "copies": [
+    {
+      "source": "paper-identification/research/identification_followup/outputs/figure_fixed.png",
+      "destination": "figures/fixed_design.png",
+      "bytes": 75926,
+      "sha256": "9cd79c81015f03d4abf839613781a1724a9af97da665cea19d457ea2346ada1a"
+    },
+    {
+      "source": "paper-identification/research/learning_information/outputs/figure_task_ceilings.png",
+      "destination": "figures/task_ceilings.png",
+      "bytes": 90059,
+      "sha256": "3fb99e48f4ff1259b0393cf69d9e6e517591a79f8bdd58022b26a1075dffc265"
+    },
+    {
+      "source": "paper-identification/research/learning_information/outputs/figure_information_energy.png",
+      "destination": "figures/learning_energy.png",
+      "bytes": 238697,
+      "sha256": "c55c64831e2f14b96b2606dea028cbd363ae2b6527d2cb13f99181a93cfcc640"
+    },
+    {
+      "source": "paper-identification/research/learning_information/outputs/figure_matched_cost.png",
+      "destination": "figures/matched_cost.png",
+      "bytes": 88336,
+      "sha256": "53887ae71b4955711004754dafe6f606f63a1ec4d0c960cb91e86be4585edc38"
+    },
+    {
+      "source": "paper-identification/research/identification_followup/outputs/fixed_summary.json",
+      "destination": "evidence/fixed_design_summary.json",
+      "bytes": 20503,
+      "sha256": "8716eb5eaaa4cc0e5c9245ed36bb23d25bfe9957ea4cf33b740993025c5710b9"
+    },
+    {
+      "source": "paper-identification/research/identification_followup/RESULTS.md",
+      "destination": "evidence/fixed_design_results.md",
+      "bytes": 10035,
+      "sha256": "4256f366c6b95b731031b10cd3d9bbff857296f0641222d1ea08846535680034"
+    },
+    {
+      "source": "paper-identification/research/learning_information/outputs/summary.json",
+      "destination": "evidence/learning_information_summary.json",
+      "bytes": 1773348,
+      "sha256": "1866209a6ec16b5a9532190dcd9a78d850a3dcfc908c817154591f3c61d8b564"
+    },
+    {
+      "source": "paper-identification/research/learning_information/outputs/theory_constants.json",
+      "destination": "evidence/theory_constants.json",
+      "bytes": 2800,
+      "sha256": "86cd4ed7938c8cebead9681357e02a79fbeba59a01847c3711f6bee5d7178fee"
+    },
+    {
+      "source": "paper-identification/research/learning_information/RESULTS.md",
+      "destination": "evidence/learning_information_results.md",
+      "bytes": 21327,
+      "sha256": "438317420536b581dd79ac3c3f9df60fbc87da3bc5244001fbd8275bb6ca928f"
+    },
+    {
+      "source": "paper-identification/research/learning_information/ANALYSIS_SPEC.md",
+      "destination": "evidence/learning_information_protocol.md",
+      "bytes": 8782,
+      "sha256": "7b637c2f8ecff9d660ce9a69a0e0b47fb73ac069edd160f7617c8cc85d2fad6d"
+    },
+    {
+      "source": "paper-identification/research/learning_information/THEORY.md",
+      "destination": "evidence/learning_information_theory.md",
+      "bytes": 13141,
+      "sha256": "ff68fecd77dc8dcf572bd28a200631bc5a62a6dcd1049306fd0f31a28025047e"
+    },
+    {
+      "source": "paper-identification/research/learning_information/NUMERICAL_REPORT.md",
+      "destination": "evidence/learning_information_reproduction.md",
+      "bytes": 11643,
+      "sha256": "e2d2787035f0d8583ef1cc34776d3a28b84fd3218e7702e6f968a7c62a8604ac"
+    }
+  ]
+}
