@@ -1,0 +1,106 @@
+{
+  "scope": "Subsequent sufficient-rule audit with stochastic acquisition; no sensor, animal readout, or power.",
+  "base_paper_revision": "0a9b73a2feaf84ac64d57e7b4f7d9a97534b480b",
+  "prior": [
+    1,
+    1,
+    1
+  ],
+  "epsilon_per_probability": 0.02,
+  "physical_probabilities": {
+    "P": [
+      0.2,
+      0.4,
+      0.4
+    ],
+    "Q": [
+      0.2,
+      0.7,
+      0.1
+    ]
+  },
+  "rule": "Eligible before the outcome iff the model's entire probability vector lies in its simplex box.",
+  "new_outputs_not_frozen_evidence": true,
+  "robust_score_bounds": {
+    "I_P_min": 0.9553009997,
+    "I_P_max": 1.0043903624,
+    "I_Q_min": 1.0396153135,
+    "I_Q_max": 1.0958102025
+  },
+  "minimum_error_gap": 0.0352249511,
+  "U_P_low_min_all_test_visits": 0.023882525,
+  "U_Q_high_max_all_test_visits": 0.010849606,
+  "four_context_training_outcomes": 228,
+  "four_context_test_outcomes": 80,
+  "excluded_costs": "Cue/scene familiarization, introductions, behavior diagnostics, and all timing/recording overhead.",
+  "rows": [
+    {
+      "arm": "P-low",
+      "training_outcomes": 17,
+      "test_visits": 20,
+      "concentration_before_test": [
+        20,
+        39
+      ],
+      "expected_all_target_events": 4.0,
+      "eligibility_probabilities_by_test_visit": [
+        0.0501171144,
+        0.0,
+        0.0428501328,
+        0.0428501328,
+        0.0,
+        0.0391047138,
+        0.0,
+        0.0345372832,
+        0.0345372832,
+        0.0,
+        0.0320597326,
+        0.0598448343,
+        0.0289250032,
+        0.0289250032,
+        0.0551800062,
+        0.0271655415,
+        0.0512264497,
+        0.0248814184,
+        0.0248814184,
+        0.0477723234
+      ],
+      "expected_eligible_target_events": 0.1249716782,
+      "probability_at_least_one_eligible_target": 0.097102378
+    },
+    {
+      "arm": "Q-high",
+      "training_outcomes": 97,
+      "test_visits": 20,
+      "concentration_before_test": [
+        100,
+        119
+      ],
+      "expected_all_target_events": 4.0,
+      "eligibility_probabilities_by_test_visit": [
+        0.2264041963,
+        0.1504353933,
+        0.1482680358,
+        0.1455679458,
+        0.1457709402,
+        0.1652089199,
+        0.1407160854,
+        0.1622321254,
+        0.1392943884,
+        0.1574700386,
+        0.2081019334,
+        0.1754135129,
+        0.1529607561,
+        0.1562040988,
+        0.1740243563,
+        0.1519337409,
+        0.1714489771,
+        0.1687751108,
+        0.1476273027,
+        0.1949964823
+      ],
+      "expected_eligible_target_events": 0.6565708681,
+      "probability_at_least_one_eligible_target": 0.2467760659
+    }
+  ]
+}

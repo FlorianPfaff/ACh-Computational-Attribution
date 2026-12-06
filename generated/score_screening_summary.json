@@ -1,0 +1,52 @@
+{
+  "scope": "Exact stationary count acquisition with perfect model-state access; not neural power.",
+  "base_paper_revision": "157d0bf9dc3c0f31e38acc9186819dd96f4b0aa4",
+  "threshold_source": "Existing epsilon=.02 box extrema and concentration windows, with no threshold search.",
+  "prior": [
+    1,
+    1,
+    1
+  ],
+  "four_context_outcome_cost": 308,
+  "test_visits_per_context": 20,
+  "expected_targets_before_screening_per_context": 4,
+  "squared_thresholds": {
+    "I_low_max": "1261/1250",
+    "I_high_min": "1351/1250",
+    "U_low_min": "4563/8000000",
+    "U_high_max": "1501/12751250"
+  },
+  "minimum_raw_error_gap": 0.0352249511,
+  "minimum_raw_update_gap": 0.013032919,
+  "paired_yield_assumption": "Independent P-low and Q-high bank histories; at least one event per arm is not power.",
+  "rows": [
+    {
+      "rule": "probability_box",
+      "arms": {
+        "P-low": {
+          "expected_eligible_targets": 0.1249716782,
+          "probability_at_least_one": 0.097102378
+        },
+        "Q-high": {
+          "expected_eligible_targets": 0.6565708681,
+          "probability_at_least_one": 0.2467760659
+        }
+      },
+      "probability_both_arms_at_least_one": 0.0239625428
+    },
+    {
+      "rule": "score_bounds",
+      "arms": {
+        "P-low": {
+          "expected_eligible_targets": 2.3376809333,
+          "probability_at_least_one": 0.6871673084
+        },
+        "Q-high": {
+          "expected_eligible_targets": 2.4472627238,
+          "probability_at_least_one": 0.7293197779
+        }
+      },
+      "probability_both_arms_at_least_one": 0.5011647088
+    }
+  ]
+}
