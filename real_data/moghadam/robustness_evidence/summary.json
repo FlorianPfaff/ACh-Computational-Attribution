@@ -1,0 +1,37 @@
+{
+  "all_leave_one_mouse_out_means_positive": true,
+  "analysis": "small_sample_robustness_and_replication_design",
+  "cohen_dz": 1.0797375694302735,
+  "inference_sensitivity": {
+    "exact_mean_sign_flip_p": 0.0625,
+    "exact_sign_test_p": 0.21875,
+    "exact_wilcoxon_p": 0.0625,
+    "parametric_t_p": 0.0457110671270783
+  },
+  "interpretation": "The direction is robust to leave-one-mouse-out and all prespecified effect specifications, but threshold conclusions depend on distributional assumptions. The result remains directional rather than definitive.",
+  "maximum_leave_one_mouse_out_mean": 0.4450176220820506,
+  "mean_effect": 0.34592539378496756,
+  "median_effect": 0.2924982901216834,
+  "minimum_leave_one_mouse_out_mean": 0.25322326860933975,
+  "mouse_count": 6,
+  "positive_mice": 5,
+  "positive_specification_fraction": 1.0,
+  "reference_posterior": {
+    "ci95_high": 0.6821426814491818,
+    "ci95_low": 0.00970810612075329,
+    "probability_mean_gt_zero": 0.9771444664364608
+  },
+  "schema_version": 1,
+  "sd_mouse_effect": 0.3203791398751606,
+  "session_count": 10,
+  "specification_count": 24,
+  "t_ci95": [
+    0.009708106120753346,
+    0.6821426814491818
+  ],
+  "variance_components": {
+    "between_mouse_variance": 0.025348734581663743,
+    "unbalanced_effective_sessions": 1.64,
+    "within_session_variance": 0.1542199100589798
+  }
+}

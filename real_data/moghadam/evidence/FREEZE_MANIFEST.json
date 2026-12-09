@@ -11,7 +11,7 @@
     "archive_name": "all_data.zip",
     "archive_size_bytes": 611497723,
     "archive_sha256": "eb36477b863dcd0fe94812fd1ce44277c10602c8c92a95fb08a22ec580246f95",
-    "dataset_lock_sha256": "a895318acac8362a454815ab6434a5d4ae892d88a25d2b2644d7f3f9c061a7e"
+    "dataset_lock_sha256": "a895318acac8362a454815ab6434a5d4ae892d88a25d2b2644d7f3f9c061a7e4"
   },
   "command": "PYTHONPATH=. python3 -m real_data.moghadam.validation.run --data <locked-data-root> --lock real_data/moghadam/dataset_lock.json --output <fresh-output-dir>",
   "execution": {

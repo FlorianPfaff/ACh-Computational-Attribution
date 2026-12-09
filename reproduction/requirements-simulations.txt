@@ -1,0 +1,7 @@
+# Scientific simulation environment recorded by the frozen capsules.
+# Use CPython 3.14.4 on Linux/WSL and single-threaded BLAS.
+numpy==2.3.5
+scipy==1.16.3
+mpmath==1.3.0
+matplotlib==3.10.9
+pytest==9.1.1

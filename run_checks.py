@@ -13,6 +13,7 @@ def main() -> int:
     ]
     commands += [
         [sys.executable, "real_data/moghadam/verify_evidence.py"],
+        [sys.executable, "real_data/moghadam/verify_robustness_evidence.py"],
         [sys.executable, "-m", "pytest", "-q", "real_data/moghadam/tests"],
     ]
     for command in commands:
