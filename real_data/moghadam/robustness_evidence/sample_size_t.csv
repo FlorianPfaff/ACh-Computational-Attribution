@@ -1,0 +1,4 @@
+scenario,standardized_effect,mice_for_80pct_power,mice_for_90pct_power
+observed,1.0797375694302735,9,12
+minimum_leave_one_out,0.7903862551975485,15,19
+half_observed,0.5398687847151368,29,39

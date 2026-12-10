@@ -1,0 +1,7 @@
+# Frozen evidence is SHA-256 verified. Preserve archived bytes on every platform.
+evidence/** -text
+generated/** -text
+figures/** -text
+real_data/moghadam/dataset_lock.json -text
+real_data/moghadam/evidence/** -text
+real_data/moghadam/robustness_evidence/** -text

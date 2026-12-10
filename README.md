@@ -63,6 +63,8 @@ The first command recreates the four vector result plots (TikZ) from the frozen 
 
 ## Original simulation archive — release still required
 
+See the [simulation runbook and SHA-256 verifier](reproduction/README.md) for staging the original archive, recomputing the exploratory attribution summary, and preparing a fresh run without altering frozen predecessors.
+
 The complete original simulation capsules were maintained separately. The frozen numerical summaries, theory, protocol and reproduction instructions in `evidence/` do not contain the full scientific source, predecessor inputs, keyed observations, decision chunks and audit records. In particular, the capsules `purity_power`, `purity_frontier`, `identification_followup` and `learning_information` and their exact dependencies still need an archival release.
 
 See [provenance](evidence/PROVENANCE.json), the [fixed-design results](evidence/fixed_design_results.md), the [learning-study protocol](evidence/learning_information_protocol.md), the [numerical results](evidence/learning_information_results.md) and the [original reproduction instructions](evidence/learning_information_reproduction.md). The analytical checks do not replace these missing capsules. An independent reproduction of the original Monte Carlo simulations is not established by this repository alone.

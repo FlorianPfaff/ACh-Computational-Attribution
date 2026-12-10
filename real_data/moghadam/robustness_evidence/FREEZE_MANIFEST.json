@@ -1,0 +1,60 @@
+{
+  "schema_version": 2,
+  "analysis": "small_sample_robustness_and_replication_design",
+  "analysis_git_commit": "001728a848b85e4aee04fc0759d1dace586f875d",
+  "base_external_analysis_git_commit": "59943107cbad8db457af8820073ae89376e060f5",
+  "base_compact_freeze_git_commit": "d8d2f6f002a2761549d5ace35ea2c59e4af613b0",
+  "generated_at_utc": "2026-08-25T00:36:43Z",
+  "source_archive_sha256": "eb36477b863dcd0fe94812fd1ce44277c10602c8c92a95fb08a22ec580246f95",
+  "source_archive_size_bytes": 611497723,
+  "external_input": {
+    "summary.json": {
+      "bytes": 9708,
+      "sha256": "d098a52ba88e332550e2e294153f831ed265c4b2aa52d5150ac9b6cb69a1710f"
+    },
+    "fold_scores.csv": {
+      "bytes": 9941,
+      "sha256": "2c140a9eb74075a127c9222de70e04ebf80bdb8bc6b23e216841e6cb58598493"
+    },
+    "exploration_mouse_effects.csv": {
+      "bytes": 885,
+      "sha256": "5da39793655371260793199cfdb7e9242c71526addee35a507b7c5ea0bfd180b"
+    },
+    "exploration_session_effects.csv": {
+      "bytes": 1474,
+      "sha256": "7779d9b87841dd700e409da326f64e36823bec836a1bd8c8c90941cc09934d8e"
+    }
+  },
+  "command": "PYTHONPATH=. python3 -m real_data.moghadam.robustness.run --external-results <corrected-external-results> --output <fresh-output-dir>",
+  "execution": {
+    "host_class": "gpuserver4090",
+    "elapsed_seconds": 1.18,
+    "maximum_resident_set_kib": 211244,
+    "exit_status": 0
+  },
+  "numerical_stability": {
+    "noncentral_t_power_formula": "sf(critical, df, -ncp) + sf(critical, df, ncp)",
+    "finite_bounded_monotone_test_mouse_range": [3, 500],
+    "prospective_power_blank_cells": 0,
+    "prospective_power_nonfinite_cells": 0
+  },
+  "cohort": {
+    "mice": 6,
+    "moved_object_sessions": 10
+  },
+  "claim_gates": {
+    "all_leave_one_mouse_out_means_positive": true,
+    "all_prespecified_point_estimates_positive": true,
+    "exact_mean_sign_flip_p_below_0_05": false,
+    "timing_specificity_any_exact_p_below_0_05": false
+  },
+  "prospective_mice_for_power": {
+    "observed_effect": {"power_0_80": 9, "power_0_90": 12},
+    "minimum_leave_one_out_effect": {"power_0_80": 15, "power_0_90": 19},
+    "half_observed_effect": {"power_0_80": 29, "power_0_90": 39},
+    "variance_calibrated_one_session": {"power_0_80": 14, "power_0_90": 18},
+    "variance_calibrated_two_sessions": {"power_0_80": 9, "power_0_90": 12}
+  },
+  "redistribution_boundary": "The robustness freeze contains only aggregate and mouse-level derived results. Its session-level input is bound by size and SHA-256 but is not redistributed; it is regenerated from the locked public archive.",
+  "claim_boundary": "The positive moved-object direction survives leave-one-mouse-out and point-estimate specification checks, but exact small-sample inference remains above 0.05 for the prespecified mean and timing controls are null. Power values are prospective design calibrations, not additional evidence from the six mice."
+}
